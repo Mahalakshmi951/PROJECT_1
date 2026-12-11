@@ -13,4 +13,6 @@ Department :CSE
 About:
 A mobile app leveraging AI (CNN model) for plant disease detection, offering treatment suggestions and offline functionality to support farmers effectively.
 
+THIS PROJECT IS DONE BY RAMYASHREE
+
 #AgriTech #PlantHealth #Innovation
